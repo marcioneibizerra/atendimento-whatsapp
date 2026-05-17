@@ -1,0 +1,51 @@
+project/
+│
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   │
+│   │   ├── main.py
+│   │   ├── schemas.py
+│   │   │
+│   │   ├── database/
+│   │   │   ├── __init__.py
+│   │   │   └── database.py
+│   │   │
+│   │   ├── models/
+│   │   │   ├── __init__.py
+│   │   │   └── models.py
+│   │   │
+│   │   ├── routes/
+│   │   │   ├── __init__.py
+│   │   │   ├── atendimento.py
+│   │   │   ├── clientes.py
+│   │   │   ├── mensagens.py
+│   │   │   └── pix.py
+│   │   │
+│   │   └── services/
+│   │       ├── __init__.py
+│   │       ├── ocr.py
+│   │       └── waha.py
+│   │
+│   ├── uploads/
+│   │   ├── comprovantes/
+│   │   ├── imagens/
+│   │   └── audios/
+│   │
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── n8n/
+│
+├── postgres/
+│   └── init.sql
+│
+├── scripts/
+│   └── init-waha.sh
+│
+├── waha/
+│   └── sessions/
+│
+├── .env
+├── docker-compose.yml
+└── .gitignore

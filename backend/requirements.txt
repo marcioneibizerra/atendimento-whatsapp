@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+sqlalchemy
+python-dotenv
+requests
+pydantic
+opencv-python-headless
+pytesseract
+Pillow
+python-multipart

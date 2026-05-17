@@ -1,0 +1,26 @@
+whatsapp-automation/
+├── .env
+├── .gitignore
+├── docker-compose.yml
+├── Dockerfile
+├── requirements.txt
+├── main.py
+├── README.md
+├── uploads/
+├── postgres/
+│   └── data/
+├── waha/
+│   └── sessions/
+└── app/
+    ├── database/
+    │   └── database.py
+    ├── models/
+    │   └── models.py
+    ├── routes/
+    │   ├── whatsapp.py
+    │   └── pix.py
+    ├── services/
+    │   ├── waha.py
+    │   └── ocr.py
+    └── utils/
+        └── helpers.py
